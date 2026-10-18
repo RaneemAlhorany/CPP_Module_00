@@ -1,4 +1,4 @@
-# c00
+
 # CPP Module 00
 
 > The first C++ module from the 42 Common Core.
