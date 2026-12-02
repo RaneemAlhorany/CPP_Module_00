@@ -5,13 +5,13 @@
 
 ---
 
-## 📘 The Book: C01
+## 📘 The Book: C00
 
 All my notes for this module are collected in one bilingual book (Arabic + English) that explains every concept from scratch, with working examples, summaries and exercises with answers.
 
-**[Open the book (rendered)](https://htmlpreview.github.io/?https://github.com/RaneemAlhorany/CPP_Module_00/blob/main/C01.html)** · [Source file: `C01.html`](./C01.html)
+**[Open the book (rendered)](https://htmlpreview.github.io/?https://github.com/RaneemAlhorany/CPP_Module_00/blob/main/C00.html)** · [Source file: `C00.html`](./C00.html)
 
-> Tip: download `C01.html` and open it in any browser to read it offline.
+> Tip: download `C00.html` and open it in any browser to read it offline.
 
 | | |
 |---|---|
@@ -61,7 +61,7 @@ CPP_Module_00/
 │   └── ex02/          # Account Management System (bonus)
 │
 ├── c00 summary/       # my concept notes (.cpp files + Makefile template)
-├── C01.html           # the book built from these notes
+├── C00.html           # the book built from these notes
 └── README.md
 ```
 
