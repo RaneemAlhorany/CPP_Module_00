@@ -1,8 +1,31 @@
-
 # CPP Module 00
 
 > The first C++ module from the 42 Common Core.
-> This project introduces the fundamentals of C++98, classes, objects, member functions, namespaces, streams, initialization lists, and basic OOP concepts.
+> This project introduces the fundamentals of C++98: classes, objects, member functions, namespaces, streams, initialization lists and basic OOP concepts.
+
+---
+
+## 📘 The Book: C01
+
+All my notes for this module are collected in one bilingual book (Arabic + English) that explains every concept from scratch, with working examples, summaries and exercises with answers.
+
+**[Open the book (rendered)](https://htmlpreview.github.io/?https://github.com/RaneemAlhorany/CPP_Module_00/blob/main/C01.html)** · [Source file: `C01.html`](./C01.html)
+
+> Tip: download `C01.html` and open it in any browser to read it offline.
+
+| | |
+|---|---|
+| Chapters | 18 + glossary + quick reference |
+| Code examples | 106, all compiled with `-Wall -Wextra -Werror -std=c++98` |
+| Exercises | 20, with answers |
+| Languages | Arabic, English, or both side by side (toggle at the top) |
+
+**What's inside:**
+
+1. **Getting started:** language basics, `#include`, standard streams, namespaces, string tools, references, pointers and memory
+2. **Object-oriented programming:** classes, constructors, destructor, encapsulation, const and static members, header files
+3. **Time and date:** timestamps, `time_t`, `struct tm` and `strftime`
+4. **Building:** the Makefile, and a final project that combines everything
 
 ---
 
@@ -27,14 +50,19 @@ During this module I learned:
 
 ---
 
-##  Project Structure
+## Project Structure
 
 ```
-CPP00/
+CPP_Module_00/
 │
-├── ex00/
-├── ex01/
-├──ex02/
+├── c00/
+│   ├── ex00/          # Megaphone
+│   ├── ex01/          # My Awesome PhoneBook
+│   └── ex02/          # Account Management System (bonus)
+│
+├── c00 summary/       # my concept notes (.cpp files + Makefile template)
+├── C01.html           # the book built from these notes
+└── README.md
 ```
 
 Each exercise is independent and has its own Makefile.
@@ -43,11 +71,19 @@ Each exercise is independent and has its own Makefile.
 
 ## Compilation
 
-Compile using:
+Inside any exercise folder:
 
 ```bash
 make
 ```
+
+### Compilation Flags
+
+```bash
+-Wall -Wextra -Werror -std=c++98
+```
+
+---
 
 ## Exercises
 
@@ -56,9 +92,10 @@ make
 | ex00 | Megaphone |
 | ex01 | My Awesome PhoneBook |
 | ex02 (Bonus) | Account Management System |
+
 ---
 
-##  Concepts Covered
+## Concepts Covered
 
 - Classes
 - Objects
@@ -88,14 +125,6 @@ By completing this module I gained experience with:
 
 ---
 
-## ⚙️ Compilation Flags
-
-```bash
--Wall -Wextra -Werror -std=c++98
-```
-
-
-
 ## ⭐ Bonus
 
 The bonus exercise extends the module by implementing an **Account Management System** that simulates banking operations using static class members.
@@ -112,7 +141,6 @@ The bonus exercise extends the module by implementing an **Account Management Sy
 - C++98 coding standards
 
 This exercise strengthened my understanding of how static data and member functions are shared between all instances of a class and how object lifecycle events can be tracked.
-
 
 ---
 
